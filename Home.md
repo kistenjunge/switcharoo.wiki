@@ -2,4 +2,5 @@
 
 ## Future feature requests
 
-* Fetching games is configurable & automated (https://www.npmjs.com/package/node-schedule)
+* Update periodically list | configurable & automated -> https://www.npmjs.com/package/node-schedule (or use crontab ;-))
+* Timestamp of last update
